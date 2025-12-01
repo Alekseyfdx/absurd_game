@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local AI Hub</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Локальный AI-Хаб</h1>
+      <div class="status-bar">
+        <label class="toggle">
+          <input type="checkbox" id="web-access" />
+          Доступ в интернет
+        </label>
+        <span class="badge" id="server-status">Сервер активен</span>
+      </div>
+    </header>
+
+    <main>
+      <div style="margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+        <div>
+          <strong>Мультимодельный режим</strong>
+          <div><small>Один промпт → сразу всем моделям. Ответы появляются параллельно.</small></div>
+        </div>
+        <div id="model-count" class="badge"></div>
+      </div>
+      <section id="cards"></section>
+    </main>
+
+    <div class="input-bar">
+      <div class="input-wrapper">
+        <textarea id="prompt" placeholder="Напишите запрос..."></textarea>
+        <button id="send">Отправить</button>
+      </div>
+    </div>
+
+    <script src="/static/main.js"></script>
+  </body>
+</html>

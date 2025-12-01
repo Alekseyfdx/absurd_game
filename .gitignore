@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+history/*.json
+history/*.txt
+knowledge/*.pdf
+knowledge/*.txt
+knowledge/*.md
